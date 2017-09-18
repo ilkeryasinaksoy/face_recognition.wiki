@@ -1,5 +1,3 @@
-# Çalışma Şekli (Optimizasyonlar)
-
 ## Optimizasyon 1
 Yüz algılama gerçekleştikten sonra yüksek doğruluğu sağlamak amacıyla, ayrıca yüzdeki gözlerin algılanması işlemi gerçekleştirilmektedir. Bu amaçla yüzün sağ ve sol yarısı ayrı ayrı incelenmektedir. Eğer yüzün hem sağ hem de sol yarısında göz algılanması başarılı olduysa yüz algılama işleminin başarılı olduğu kabul edilir. Aksi halde (en az bir gözün algılanması başarısız olmuşsa) yüz algılama başarısız olmuş demektir.
 
