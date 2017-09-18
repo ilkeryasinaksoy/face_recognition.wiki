@@ -1,3 +1,3 @@
 # Algoritma Akış Şeması
 
-![Algoritma Akış Şeması](http://185.111.233.48:2082/cpsess4305712656/viewer/home%2fdlwilker%2fpublic_ftp%2fincoming/flow_chart.png)
+![Algoritma Akış Şeması](http://images.imagebam.com/41/bb/5d/9a20cc601590883.png)
