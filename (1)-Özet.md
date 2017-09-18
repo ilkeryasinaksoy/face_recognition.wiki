@@ -1,5 +1,3 @@
-# Özet
-
 Bu projede değişen ortam koşullarını (ışık, gürültü) göz önüne alarak, sağlanan
 vidyo akışındaki yüzleri algılayıp, veritabanındaki halihazırda eğitilmiş yüz verileri
 ile karşılaştırıp, önyüz tanımanın(frontal face) gerçekleştirilmesi amaçlanmıştır.
