@@ -9,22 +9,15 @@ OpenCV görüntü işleme kütüphanesi aşağıdaki bayrak dizisiyle derlenmeli
 >     -D BUILD_opencv_python3=OFF \
 >     -D BUILD_PERF_TESTS=OFF \
 >     -D BUILD_TESTS=OFF \
-
 >     -D CMAKE_BUILD_TYPE=RELEASE \
 >     -D CMAKE_INSTALL_PREFIX=/usr/local \
-
 >     -D CUDA_FAST_MATH=OFF \
-
 >     -D ENABLE_FAST_MATH=ON \
-
 >     -D INSTALL_C_EXAMPLES=OFF \
 >     -D INSTALL_PYTHON_EXAMPLES=OFF \
-
 >     -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules \
 >     -D OPENCV_ENABLE_NONFREE=OFF \
-
 >     -D PYTHON_DEFAULT_EXECUTABLE=$(which python3) \
-
 >     -D WITH_CUBLAS=OFF \
 >     -D WITH_CUDA=OFF \
 >     -D WITH_EIGEN=ON \
@@ -38,8 +31,6 @@ OpenCV görüntü işleme kütüphanesi aşağıdaki bayrak dizisiyle derlenmeli
 >     -D WITH_OPENEXR=OFF \
 >     -D WITH_OPENGL=OFF \
 >     -D WITH_TBB=ON ..
-
-
 
 # Otomatik Derleme
 
