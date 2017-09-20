@@ -6,11 +6,13 @@
 
 # İstemci(ler)
 
-Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi kullanılacaktır.
+Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi kullanılmıştır.
 
 # Vidyo sunucu
 
 Vidyo sunucu olarak Wowza Media Server tercih edilmiştir.
 
 # Wowza Media Server Kurulum ve Ayarlar
+
+Üyelik sayfasında üyelik oluşturduktan sonra karşımıza çıkan sayfadan işletim sistemimize uygun kurulum dosyasını indiriyoruz. [Windows](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-windows-installer.exe) [Linux](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-linux-x64-installer.run) [Mac](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-osx-installer.dmg)
 
