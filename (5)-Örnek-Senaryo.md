@@ -14,5 +14,5 @@ Vidyo sunucu olarak Wowza Media Server tercih edilmiştir.
 
 # Wowza Media Server Kurulum ve Ayarlar
 
-Üyelik sayfasında üyelik oluşturduktan sonra karşımıza çıkan sayfadan işletim sistemimize uygun kurulum dosyasını indiriyoruz. [Windows](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-windows-installer.exe) [Linux](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-linux-x64-installer.run) [Mac](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-osx-installer.dmg)
+Üyelik sayfasından üyelik oluşturulduktan sonra çıkan sayfadan veya posta kutusuna düşen epostadaki linkten kullanılan işletim sistemine uygun kurulum dosyasını indirilir. [Windows](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-windows-installer.exe) [Linux](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-linux-x64-installer.run) [Mac](https://www.wowza.com/downloads/WowzaStreamingEngine-4-7-1/WowzaStreamingEngine-4.7.1-osx-installer.dmg)
 
