@@ -4,10 +4,6 @@
 
 ![Çalışma şeması](http://images.imagebam.com/7c/d0/1b/b25f22602929443.png)
 
-# İstemci(ler)
-
-Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi kullanılmıştır.
-
 # Vidyo sunucu
 
 Vidyo sunucu olarak Wowza Media Server tercih edilmiştir.
@@ -21,6 +17,11 @@ Kurulum bittikten sonra [http://localhost:8088/enginemanager/login.htm](http://l
 ![Adım 2](http://images.imagebam.com/ee/f7/44/25e887605196813.png)
 ![Adım 3](http://images.imagebam.com/00/25/31/fe2c56605196833.png)
 ![Adım 4](http://images.imagebam.com/8b/f6/19/94a27a605196863.png)
+
+# İstemci(ler)
+
+Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi kullanılmıştır. Bu amaçla [libstreaming-example3](https://github.com/fyhertz/libstreaming-examples) kullanılacaktır. libstreaming-example3 uygulamasına ait ekran görüntüleri:
+
 
 
 
