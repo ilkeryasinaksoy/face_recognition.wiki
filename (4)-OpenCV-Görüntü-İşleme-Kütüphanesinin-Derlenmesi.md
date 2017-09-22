@@ -34,4 +34,5 @@ OpenCV görüntü işleme kütüphanesi aşağıdaki bayrak dizisiyle derlenmeli
 
 # Otomatik Derleme
 
-Otomatik derleme ve kurulum için linkteki bash script’inin çalıştırılması yeterlidir. (Script Linux Ubuntu dağıtımı baz alınarak hazırlanmıştır.)
+Otomatik derleme ve kurulum için (OpenCV 3.3.0) [linkteki](http://ilkeraksoy.net/wp-content/uploads/2017/09/opencv_install.sh) bash script’inin çalıştırılması yeterlidir. (Script Linux-Ubuntu dağıtımı baz alınarak hazırlanmıştır.)
+
