@@ -16,7 +16,7 @@ Kurulum bittikten sonra [http://localhost:8088/enginemanager/login.htm](http://l
 ![Adım 1](http://images.imagebam.com/59/a7/c7/26e8b5605196783.png)
 ![Adım 2](http://images.imagebam.com/ee/f7/44/25e887605196813.png)
 ![Adım 3](http://images.imagebam.com/00/25/31/fe2c56605196833.png)
-![Adım 4](http://images.imagebam.com/8b/f6/19/94a27a605196863.png)
+![Adım 4](http://images.imagebam.com/d1/c8/64/191168605528583.png)
 
 # İstemci(ler)
 
