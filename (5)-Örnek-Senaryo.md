@@ -20,7 +20,7 @@ Kurulum bittikten sonra [http://localhost:8088/enginemanager/login.htm](http://l
 
 # İstemci(ler)
 
-Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi kullanılmıştır. Bu amaçla [libstreaming-example3](https://github.com/fyhertz/libstreaming-examples) kullanılacaktır. libstreaming-example3 uygulamasına ait ekran görüntüleri:
+Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi tercih edilmiştir. Bu amaçla [libstreaming-example3](https://github.com/fyhertz/libstreaming-examples) kullanılacaktır. libstreaming-example3 uygulamasına ait ekran görüntüleri:
 
 
 
