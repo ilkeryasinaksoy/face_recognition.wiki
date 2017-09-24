@@ -18,9 +18,7 @@ Kurulum bittikten sonra [http://localhost:8088/enginemanager/login.htm](http://l
 ![Adım 3](http://images.imagebam.com/00/25/31/fe2c56605196833.png)
 ![Adım 4](http://images.imagebam.com/d1/c8/64/191168605528583.png)
 
-Sonrasında [linkteki](http://www.wowza.com/downloads/tutorials/live/Application.xml) dosya /wowza/media/server/kurulum/dizini/conf/live/ klasörüne kopyalanır.
-
-Ayrıca Application.xml dosyasındaki <PublishMethod>digest</PublishMethod> satırındaki "digest" kısmı "none" olarak güncellenmelidir.
+Sonrasında [linkteki](http://www.wowza.com/downloads/tutorials/live/Application.xml) Application.xml dosyası /wowza/media/server/kurulum/dizini/conf/live/ klasörüne kopyalanır.
 
 # İstemci(ler)
 
