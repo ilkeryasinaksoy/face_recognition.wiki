@@ -20,6 +20,8 @@ Kurulum bittikten sonra [http://localhost:8088/enginemanager/login.htm](http://l
 
 Sonrasında [linkteki](http://www.wowza.com/downloads/tutorials/live/Application.xml) dosya /wowza/media/server/kurulum/dizini/conf/live/ klasörüne kopyalanır.
 
+Ayrıca Application.xml dosyasındaki <PublishMethod>digest</PublishMethod> satırındaki "digest" kısmı "none" olarak güncellenmelidir.
+
 # İstemci(ler)
 
 Android cihaz(lar)dan vidyo akışı sağlamak adına, [libstreaming](https://github.com/fyhertz/libstreaming) vidyo akış kütüphanesi tercih edilmiştir. Bu amaçla [libstreaming-example3](https://github.com/fyhertz/libstreaming-examples) kullanılacaktır. libstreaming-example3 uygulamasına ait ekran görüntüleri:
