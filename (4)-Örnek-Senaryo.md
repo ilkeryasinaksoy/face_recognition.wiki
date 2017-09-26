@@ -18,7 +18,7 @@ Ana ekran:
 ![Çözünürlük ve bit oranı seçim ekranı](http://images.imagebam.com/51/7a/b8/ebef8c608478753.png)
 Vidyo akış ekranı:
 ![Vidyo akış ekranı](http://images.imagebam.com/0f/d3/05/bcfe12608478783.png)
-Wowza Media Server anlık kontrol:
+Wowza Media Server anlık takip:
 ![Wowza Media Server anlık takip](http://images.imagebam.com/ae/9d/c8/06b1e3608479143.png)
 
 # Vidyo akışının yüz tanıma uygulaması tarafından yakalanması
